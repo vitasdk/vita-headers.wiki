@@ -1,1 +1,1 @@
-If you have any question about this article or another one, don't hesitate to contact us on our [IRC channel][#vitasdk at Freenode](http://webchat.freenode.net?channels=%23vitasdk). Be patient, we are not permanently checking the channel.
+If you have any question about this article or another one, don't hesitate to contact us on our [IRC channel: #vitasdk at Freenode](http://webchat.freenode.net?channels=%23vitasdk). Be patient, we are not permanently checking the channel.
