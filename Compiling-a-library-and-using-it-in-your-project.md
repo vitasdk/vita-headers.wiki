@@ -50,7 +50,7 @@ We will use [Onigmo](https://github.com/k-takata/Onigmo) for the example.
 
 First we tell the autoconfig tool that we want to compile the library for the PS Vita:
 ```
-./configure --host arm-vita-eabi
+./configure --host arm-vita-eabi --disable-shared --enable-static
 ```
 
 Now we can compile it:
